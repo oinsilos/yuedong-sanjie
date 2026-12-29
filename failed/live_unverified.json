@@ -1,0 +1,110 @@
+[
+ {
+  "name": "jundie-Cat-live.txt",
+  "url": "http://home.jundie.top:81/Cat/tv/live.txt",
+  "http": 404,
+  "reason": "HTTP 404"
+ },
+ {
+  "name": "ibert-fmml_ipv6",
+  "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
+  "http": 200,
+  "reason": "频道=82 抽样=0/6 全部不可播"
+ },
+ {
+  "name": "YanG-1989-Gather.m3u",
+  "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+  "http": 200,
+  "reason": "频道=123 抽样=0/6 全部不可播"
+ },
+ {
+  "name": "YanG-1989-Gather.m3u(ghproxy)",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+  "http": 200,
+  "reason": "频道=123 抽样=0/6 全部不可播"
+ },
+ {
+  "name": "fanmingming-ipv4.m3u",
+  "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv4.m3u",
+  "http": 404,
+  "reason": "HTTP 404"
+ },
+ {
+  "name": "fanmingming-live-domain",
+  "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
+  "http": 0,
+  "reason": "HTTP 0"
+ },
+ {
+  "name": "YanG-1989-IPV4.m3u",
+  "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Guovin/TV/ipv4/result.m3u",
+  "http": 404,
+  "reason": "HTTP 404"
+ },
+ {
+  "name": "imfile-m3u",
+  "url": "https://raw.githubusercontent.com/imfile/iptv/main/iptv.m3u",
+  "http": 404,
+  "reason": "HTTP 404"
+ },
+ {
+  "name": "kstore-live",
+  "url": "https://live.kilvn.com/iptv.m3u",
+  "http": 0,
+  "reason": "HTTP 0"
+ },
+ {
+  "name": "whdhr-iptv",
+  "url": "https://raw.githubusercontent.com/whdhr/iptv/main/iptv.m3u",
+  "http": 404,
+  "reason": "HTTP 404"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "http://tvbox6.icu/live.txt",
+  "http": 410,
+  "reason": "HTTP 410"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "https://ghgo.xyz/raw.githubusercontent.com/YanG-1989/m3u/refs/heads/main/Gather.m3u",
+  "http": "ERR",
+  "reason": "HTTPSConnectionPool(host='ghgo.xyz', port=443): Max retries exceeded with url: /raw.githubusercontent.com/YanG-1989/m3u/"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "https://live.kilvn.com/iptv.m3u",
+  "http": "ERR",
+  "reason": "HTTPSConnectionPool(host='live.kilvn.com', port=443): Max retries exceeded with url: /iptv.m3u (Caused by NameResolution"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "https://raw.gitcode.com/xiaoqi719/yingshi/raw/main/zhibo.txt",
+  "http": 403,
+  "reason": "HTTP 403"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "http://meowtv.cn/zb",
+  "http": "ERR",
+  "reason": "HTTPConnectionPool(host='meowtv.cn', port=80): Max retries exceeded with url: /zb (Caused by NameResolutionError(\"HTTPCo"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "https://mzjk.top/zb.txt",
+  "http": "ERR",
+  "reason": "HTTPSConnectionPool(host='mzjk.top', port=443): Max retries exceeded with url: /zb.txt (Caused by NameResolutionError(\"H"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "http://meowtv.top/zb",
+  "http": "ERR",
+  "reason": "HTTPConnectionPool(host='meowtv.top', port=80): Max retries exceeded with url: /zb (Caused by NameResolutionError(\"HTTPC"
+ },
+ {
+  "name": "源测试.txt条目",
+  "url": "https://aktv.top/live.m3u",
+  "http": "ERR",
+  "reason": "HTTPSConnectionPool(host='aktv.top', port=443): Max retries exceeded with url: /live.m3u (Caused by ConnectTimeoutError("
+ }
+]

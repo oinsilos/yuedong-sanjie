@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 启动页品牌标记：圆形朱红徽章 + 云白三界轨道标识 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- 圆形朱红徽章 -->
+    <path
+        android:fillColor="@color/brand_red"
+        android:pathData="M60,2 A58,58 0 1,1 60,118 A58,58 0 1,1 60,2 Z" />
+    <!-- 轨道环 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/cloud_white"
+        android:strokeWidth="3.8"
+        android:pathData="M60,30 A30,30 0 1,1 60,90 A30,30 0 1,1 60,30 Z" />
+    <!-- 三界圆点：上 -->
+    <path
+        android:fillColor="@color/cloud_white"
+        android:pathData="M60,22.8 A7.2,7.2 0 1,1 60,37.2 A7.2,7.2 0 1,1 60,22.8 Z" />
+    <!-- 三界圆点：右下 -->
+    <path
+        android:fillColor="@color/cloud_white"
+        android:pathData="M85.9808,67.8 A7.2,7.2 0 1,1 85.9808,82.2 A7.2,7.2 0 1,1 85.9808,67.8 Z" />
+    <!-- 三界圆点：左下 -->
+    <path
+        android:fillColor="@color/cloud_white"
+        android:pathData="M34.0192,67.8 A7.2,7.2 0 1,1 34.0192,82.2 A7.2,7.2 0 1,1 34.0192,67.8 Z" />
+    <!-- 中心圆点 -->
+    <path
+        android:fillColor="@color/cloud_white"
+        android:pathData="M60,55.4 A4.6,4.6 0 1,1 60,64.6 A4.6,4.6 0 1,1 60,55.4 Z" />
+</vector>

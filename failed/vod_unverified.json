@@ -1,0 +1,182 @@
+[
+ {
+  "name": "闪电资源",
+  "reason": "《明日乐园》复测未通过：搜索非JSON(可能被盾/不支持): 暂不支持搜索"
+ },
+ {
+  "name": "最大资源",
+  "reason": "《明日乐园》复测未通过：搜索结果中无《明日乐园》"
+ },
+ {
+  "name": "无尽资源",
+  "reason": "《明日乐园》复测未通过：搜索非JSON(可能被盾/不支持): <!DOCTYPE html><html lang=\"en-US\"><head><title>Jus"
+ },
+ {
+  "name": "量子资源",
+  "reason": "https://cj.lziapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='cj.lziapi.com', po; http://cj.lziapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='cj.lziapi.com', por; http://cj.lzcaiji.com/api.php/provide/vod/ -> ConnectionError: ('Connection aborted.'"
+ },
+ {
+  "name": "卧龙资源",
+  "reason": "https://collect.wolongzyw.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='collect.wolongzyw.; http://collect.wolongzyw.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='collect.wolongzyw.c; https://api.wolongzyw.com/api.php/provide/vod/ -> ConnectTimeout: HTT"
+ },
+ {
+  "name": "极速资源(jszyapi.com)",
+  "reason": "https://jszyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='jszyapi.com', port; http://jszyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='jszyapi.com', port=; https://cj.jszyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='"
+ },
+ {
+  "name": "暴风资源",
+  "reason": "https://bfzyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='bfzyapi.com', port; http://bfzyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='bfzyapi.com', port=; https://api.bfzyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host="
+ },
+ {
+  "name": "天空资源",
+  "reason": "https://api.tiankongapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='api.tiankongapi.co; http://api.tiankongapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='api.tiankongapi.com; https://tiankongapi.com/api.php/provide/vod/ -> 非JSON: <!DOCTYPE html>\r <"
+ },
+ {
+  "name": "新浪资源",
+  "reason": "https://api.xinlangapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='api.xinlangapi.com; http://api.xinlangapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='api.xinlangapi.com'; https://xinlangapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnec"
+ },
+ {
+  "name": "优优资源",
+  "reason": "https://api.youyuidc.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='api.youyuidc.com'; http://api.youyuidc.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='api.youyuidc.com',; https://youyuidc.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPo"
+ },
+ {
+  "name": "快车资源",
+  "reason": "https://caiji.kuaichezy.org/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='caiji.kuaichezy.or; http://caiji.kuaichezy.org/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='caiji.kuaichezy.org; https://kuaichezy.org/api.php/provide/vod/ -> ConnectionError: HTTPSConne"
+ },
+ {
+  "name": "索尼资源",
+  "reason": "https://suoniapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='suoniapi.com', por; http://suoniapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='suoniapi.com', port"
+ },
+ {
+  "name": "番茄资源",
+  "reason": "https://api.fqzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='api.fqzyapi.com',; http://api.fqzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='api.fqzyapi.com', ; https://fqzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool("
+ },
+ {
+  "name": "极狐资源",
+  "reason": "https://api.jihuapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='api.jihuapi.com',; http://api.jihuapi.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='api.jihuapi.com', "
+ },
+ {
+  "name": "豆瓣资源",
+  "reason": "https://dbzy.tv/api.php/provide/vod/ -> ConnectionError: ('Connection aborted.', ConnectionResetErro; https://caiji.dbzy5.com/api.php/provide/vod/ -> ConnectionError: ('Connection aborted.', ConnectionResetErro; http://dbzy.tv/api.php/provide/vod/ -> 非JSON: <script src=https://o.juming.hk/exp.js id="
+ },
+ {
+  "name": "好非资源",
+  "reason": "https://haofeiapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='haofeiapi.com', p; http://haofeiapi.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='haofeiapi.com', po"
+ },
+ {
+  "name": "8090资源",
+  "reason": "https://8090api.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='8090api.com', por; http://8090api.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='8090api.com', port"
+ },
+ {
+  "name": "电影天堂",
+  "reason": "https://caiji.dyttzyapi.com/api.php/provide/vod/ -> ConnectionError: ('Connection aborted.', ConnectionResetErro; http://caiji.dyttzyapi.com/api.php/provide/vod/ -> ConnectionError: ('Connection aborted.', ConnectionResetErro"
+ },
+ {
+  "name": "哔嘀影视",
+  "reason": "https://bidiapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='bidiapi.com', por; http://bidiapi.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='bidiapi.com', port"
+ },
+ {
+  "name": "快看资源",
+  "reason": "https://kkzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='kkzyapi.com', por; http://kkzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='kkzyapi.com', port"
+ },
+ {
+  "name": "金鹰资源",
+  "reason": "https://jinyingapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='jinyingapi.com', ; http://jinyingapi.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='jinyingapi.com', p"
+ },
+ {
+  "name": "飘零资源",
+  "reason": "https://p2100.net/api.php/provide/vod/ -> 非JSON: closed; http://p2100.net/api.php/provide/vod/ -> 非JSON: closed; https://api.p2100.net/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='api.p2100.net', p"
+ },
+ {
+  "name": "黑木耳",
+  "reason": "https://www.heimuer.tv/api.php/provide/vod/ -> 非JSON: <!doctype html><html lang=\"en\"><head><meta charset=\"u; http://www.heimuer.tv/api.php/provide/vod/ -> 非JSON: <!doctype html><html lang=\"en\"><head><meta charset=\"u; https://json.heimuer.xyz/api.php/provide/vod/ -> 非JSON: <!DOCTYPE html>\r <html lang"
+ },
+ {
+  "name": "如意资源",
+  "reason": "https://ruyiapi.com/api.php/provide/vod/ -> 非JSON: 404 page not found ; http://ruyiapi.com/api.php/provide/vod/ -> 非JSON: 404 page not found "
+ },
+ {
+  "name": "乐视资源",
+  "reason": "https://leshiapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='leshiapi.com', po; https://api.leshipin.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='api.leshipin.com'"
+ },
+ {
+  "name": "极速云",
+  "reason": "https://jsyunapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='jsyunapi.com', po"
+ },
+ {
+  "name": "金瓜资源",
+  "reason": "https://jinguaapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='jinguaapi.com', p"
+ },
+ {
+  "name": "快云资源",
+  "reason": "https://kuaiyunapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='kuaiyunapi.com', "
+ },
+ {
+  "name": "量子云",
+  "reason": "https://lzzyapi.com/api.php/provide/vod/ -> 接口通但播放地址探测失败"
+ },
+ {
+  "name": "小宝资源",
+  "reason": "https://xbaoty.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='xbaoty.com', port; https://api.xbaoty.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='api.xbaoty.com', "
+ },
+ {
+  "name": "奶香资源",
+  "reason": "https://naixiangapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='naixiangapi.com',"
+ },
+ {
+  "name": "金虎资源",
+  "reason": "https://jinhuapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='jinhuapi.com', po"
+ },
+ {
+  "name": "新浪资源2",
+  "reason": "https://api.xlzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='api.xlzyapi.com',"
+ },
+ {
+  "name": "量子资源(新)",
+  "reason": "https://lzizy1.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='lzizy1.com', port=; http://lzizy1.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='lzizy1.com', port=8"
+ },
+ {
+  "name": "非凡资源(新)",
+  "reason": "http://ffzy1.tv/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='ffzy1.tv', port=80); https://ffzy1.tv/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='ffzy1.tv', port=44"
+ },
+ {
+  "name": "暴风影音(新)",
+  "reason": "https://app.bfzyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='app.bfzyapi.com', ; http://app.bfzyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='app.bfzyapi.com', p"
+ },
+ {
+  "name": "小胡资源",
+  "reason": "http://c.小胡.icu/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='c.xn--yetu07f.icu'; https://c.小胡.icu/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='c.xn--yetu07f.icu"
+ },
+ {
+  "name": "淘片采集",
+  "reason": "https://taopianapi.com/cjapi/mc/vod/json.html -> code=None msg=None"
+ },
+ {
+  "name": "四九资源",
+  "reason": "https://49zy1.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='49zy1.com', port=; http://49zy1.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='49zy1.com', port=8"
+ },
+ {
+  "name": "飞速资源",
+  "reason": "https://www.feisuzyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='www.feisuzyapi.com; http://www.feisuzyapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPConnectionPool(host='www.feisuzyapi.com'"
+ },
+ {
+  "name": "奇虎资源",
+  "reason": "https://caiji.qhzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='caiji.qhzyapi.com; http://caiji.qhzyapi.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='caiji.qhzyapi.com'"
+ },
+ {
+  "name": "可可资源",
+  "reason": "https://kekezy1.com/api.php/provide/vod/ -> ConnectionError: HTTPSConnectionPool(host='kekezy1.com', por; http://kekezy1.com/api.php/provide/vod/ -> ConnectionError: HTTPConnectionPool(host='kekezy1.com', port"
+ },
+ {
+  "name": "明星MV",
+  "reason": "https://mv.wogg.link/mv/vod -> 非JSON: Forbidden"
+ },
+ {
+  "name": "新浪资源(新)",
+  "reason": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/at/xml -> ConnectTimeout: HTTPSConnectionPool(host='api.xinlangapi.com; https://api.xinlangapi.com/api.php/provide/vod/ -> ConnectTimeout: HTTPSConnectionPool(host='api.xinlangapi.com"
+ },
+ {
+  "name": "豆瓣资源(新)",
+  "reason": "https://caiji.dbzy5.com/api.php/provide/vod -> ConnectionError: ('Connection aborted.', ConnectionResetErro; https://caiji.dbzy5.com/api.php/provide/vod/ -> ConnectionError: ('Connection aborted.', ConnectionResetErro"
+ }
+]

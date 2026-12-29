@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FileProvider 可共享路径：应用私有目录根（filesDir，即 RNFS.DocumentDirectoryPath），
+  更新包存放于 <filesDir>/悦动三界/update/yuedong-<versionName>.apk；
+  额外挂载 external-files-path 作为兜底。
+-->
+<paths>
+    <files-path name="files" path="." />
+    <external-files-path name="external_files" path="." />
+</paths>

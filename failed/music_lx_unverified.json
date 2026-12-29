@@ -1,0 +1,86 @@
+[
+ {
+  "id": "flower",
+  "name": "野花🌷",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js",
+  "testSong": "绿色",
+  "reason": "kw:取链失败(Cannot read properties of undefined (reading 'code) | wy:取链失败(Cannot read properties of undefined (reading 'code) | tx:取链失败(Cannot read properties of undefined (reading 'code) | kg:取链失败(Cannot read properties of undefined (reading 'code)"
+ },
+ {
+  "id": "grass",
+  "name": "野草🌾",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/grass/latest.js",
+  "testSong": "绿色",
+  "reason": "kw:取链失败(Cannot read properties of undefined (reading 'code)"
+ },
+ {
+  "id": "feichangdao",
+  "name": "非常刀",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/feichangdao/latest.js",
+  "testSong": "绿色",
+  "reason": "wy:取链失败(所有音源均失败) | tx:取链失败(所有音源均失败) | kw:取链失败(所有音源均失败) | kg:取链失败(所有音源均失败)"
+ },
+ {
+  "id": "changqing",
+  "name": "长青SVIP音源",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/changqing/latest.js",
+  "testSong": "绿色",
+  "reason": "kg:链接不可播(522)() | tx:链接不可播(522)() | wy:链接不可播(522)() | kw:链接不可播(522)()"
+ },
+ {
+  "id": "huanyin",
+  "name": "幻音音源",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/huanyin/latest.js",
+  "testSong": "绿色",
+  "reason": "tx:链接不可播(getaddrinfo ENOTFOUND music-dl.sayqz.com)() | kw:链接不可播(getaddrinfo ENOTFOUND music-dl.sayqz.com)() | wy:链接不可播(getaddrinfo ENOTFOUND music-dl.sayqz.com)()"
+ },
+ {
+  "id": "huibq",
+  "name": "Huibq_lxmusic源",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/huibq/latest.js",
+  "testSong": "绿色",
+  "reason": "kw:取链失败(unknow error) | kg:取链失败(unknow error) | tx:取链失败(unknow error) | wy:取链失败(unknow error)"
+ },
+ {
+  "id": "juhe",
+  "name": "聚合API接口(CF)",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js",
+  "testSong": "绿色",
+  "reason": "no inited"
+ },
+ {
+  "id": "suyin",
+  "name": "溯音音源",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/suyin/latest.js",
+  "testSong": "绿色",
+  "reason": "tx:取链失败(所有音质尝试均失败) | wy:取链失败(Cannot read properties of undefined (reading 'code) | kw:取链失败(无法获取音频链接)"
+ },
+ {
+  "id": "xinghai",
+  "name": "星海音乐源",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js",
+  "testSong": "绿色",
+  "reason": "wy:取链失败(GD接口失败: 获取服务器令牌失败，请检查网络后重试) | tx:取链失败(QQ 音乐音源部分时段不可用（上游接口收紧），会尽量维持；建议优先使用网易云 / 酷狗 / 酷我 /) | kg:取链失败(后端失败: 获取服务器令牌失败，请检查网络后重试) | kw:取链失败(酷我取链失败: 获取服务器令牌失败，请检查网络后重试)"
+ },
+ {
+  "id": "helloworld",
+  "name": "HelloWorld",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/helloworld/latest.js",
+  "testSong": "绿色",
+  "reason": "kw:取链失败(所有API均失败(320k) [resolve-url:不支持320k | mobi.s:响应中未找) | kg:取链失败(所有API均失败(320k) [url:响应中未找到有效链接 | api:Error: getadd) | tx:取链失败(timeout:musicUrl) | wy:取链失败(timeout:musicUrl)"
+ },
+ {
+  "id": "yuningxi",
+  "name": "lx-玉宁熙-Pro",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/yuningxi/latest.js",
+  "testSong": "绿色",
+  "reason": "tx:取链失败(QQ音乐接口无可用地址) | wy:取链失败(unknow error) | kw:取链失败(酷我音乐解析失败) | kg:取链失败(酷狗接口未获取到有效播放链接)"
+ },
+ {
+  "id": "xinglan",
+  "name": "星澜聚合音源",
+  "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js",
+  "testSong": "绿色",
+  "reason": "tx:取链失败(timeout:musicUrl) | wy:取链失败(timeout:musicUrl) | kw:取链失败(所有后端均失败（共 10 个）\n星海主后端: 请求超时 10000ms\nHelloWorld KW ) | kg:取链失败(所有后端均失败（共 11 个）\n海堂KG: 海堂KG: 无数据\nHYWmusic KG: certi)"
+ }
+]

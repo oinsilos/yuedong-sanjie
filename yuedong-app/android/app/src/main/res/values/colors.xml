@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 悦动三界 品牌色（与 src/theme/tokens.ts 对齐） -->
+    <color name="brand_red">#C93A22</color>
+    <color name="cloud_white">#F3F5F8</color>
+</resources>

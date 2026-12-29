@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  网络安全配置：
+  直播播放源 / 采集源地址由用户或服务端动态下发，包含 http 明文地址，
+  因此必须允许明文流量（cleartextTrafficPermitted="true"），同时仅信任系统证书。
+  该配置取代了 AndroidManifest 中的 android:usesCleartextTraffic 属性。
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

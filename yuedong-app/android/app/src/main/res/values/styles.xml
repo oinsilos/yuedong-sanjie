@@ -1,0 +1,11 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+        <!-- 启动页窗口背景：云白底 + 品牌标记（Android 12+ 见 values-v31/styles.xml） -->
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+    </style>
+
+</resources>

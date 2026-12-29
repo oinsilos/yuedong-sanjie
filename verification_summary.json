@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-28",
+ "tests": {
+  "vod": "明日乐园",
+  "book": "史上最强炼气期",
+  "music": "绿色"
+ },
+ "vod_verified": 11,
+ "live_verified": 11,
+ "book_verified": 709,
+ "book_hit": 304,
+ "book_by_set": {
+  "XIU2-Yuedu": {
+   "total": 22,
+   "verified": 6,
+   "hitKeyword": 1
+  },
+  "legado内置": {
+   "total": 1,
+   "verified": 0,
+   "hitKeyword": 0
+  },
+  "破冰书源": {
+   "total": 128,
+   "verified": 33,
+   "hitKeyword": 10
+  },
+  "关耳女频": {
+   "total": 86,
+   "verified": 19,
+   "hitKeyword": 6
+  },
+  "yiove-2026最新": {
+   "total": 8,
+   "verified": 3,
+   "hitKeyword": 2
+  },
+  "酷安三舞313": {
+   "total": 1554,
+   "verified": 441,
+   "hitKeyword": 188
+  },
+  "酷安开源阅读": {
+   "total": 2117,
+   "verified": 207,
+   "hitKeyword": 97
+  }
+ },
+ "lx_verified": 7,
+ "musicfree_verified": 17,
+ "music_delivery": "server",
+ "delivery": "server_all",
+ "server_manifest": "server/sources_manifest.json",
+ "failed_vod": 45,
+ "failed_live": 18,
+ "failed_lx": 12,
+ "failed_musicfree": 59,
+ "unified_music_plugins": {
+  "dir": "server/plugins-unified",
+  "contract": "yuedong-music-plugin/1",
+  "total": 24,
+  "passedLatest": 23,
+  "note": "1 个为上游429限流，适配器本身正常"
+ }
+}
