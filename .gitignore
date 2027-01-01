@@ -5,7 +5,8 @@
 dist/*.apk
 dist/mapping/
 dist/screenshots/
-server/app/*.apk
+# ---- 服务器端源清单 / 配置 / 安装包（绝不入库，仅本地与自建服务器）----
+server/
 
 # ---- 签名与凭据（绝不入库）----
 *.keystore
